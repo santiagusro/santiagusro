@@ -22,11 +22,3 @@
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C">
 </p>
-
----
-
-## ⚡ Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=santiagusro&show_icons=true&theme=tokyonight&locale=es" alt="Estadísticas de santiagusro" />
-</p>
