@@ -1,13 +1,13 @@
 <h1 align="center">¡Hola! Soy Santiago 👋</h1>
 
-<h3 align="center">👨‍💻 Estudiante de Analista de Sistemas | Desarrollador</h3>
+<h3 align="center">👨‍💻 Estudiante | Desarrollador</h3>
 
 <br>
 
 ## 👨‍🚀 Sobre Mí
 
-- 🌱 Actualmente cursando la carrera de **Analista de Sistemas**.
-- 💻 Desarrollando principalmente con **C# (.NET)**
+
+- 💻 Desarrollando principalmente con **C# (.NET)** y **JavaScript**
 - 🏛️ También tengo bases en programación estructurada y de bajo nivel con **C**
 - 📫 Podés contactarme en: santiagors122@gmail.com
 
