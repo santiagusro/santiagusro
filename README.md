@@ -7,7 +7,7 @@
 ## 👨‍🚀 Sobre Mí
 
 
-- 💻 Desarrollando principalmente con **C# (.NET)** y **JavaScript**
+- 💻 Desarrollando principalmente con **C# (.NET)**
 - 🏛️ También tengo bases en programación estructurada y de bajo nivel con **C**
 - 📫 Podés contactarme en: santiagors122@gmail.com
 
